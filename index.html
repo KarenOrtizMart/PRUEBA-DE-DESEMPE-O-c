@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Beatles</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body id="bodyaling">
+
+    <!-- HEADER -->
+    <header class="header">
+        <section class="container-one">
+            <h1 class="logo"> <img class="logo" src="assets/IMG/logo.png" alt=""> </h1>
+
+            <!-- Nav for desktop / hamburger for mobile -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#media">Media</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Hint for JS (optional extra points) -->
+            <button class="menu-toggle">☰</button>
+        </section>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <article class="hero__overlay">
+                <h2>Rock the Night</h2>
+                <p>Upcoming Tour</p>
+                <a href="#events" class="btn">View Events</a>
+            </article>
+        </section>
+
+        <!-- EVENTS -->
+        <section id="events" class="events container">
+            <h2>Upcoming Events</h2>
+
+            <!-- Extra points: table -->
+            <table class="events__table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>City</th>
+                        <th>Venue</th>
+                        <th>Tickets</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>15/08/1965</td>
+                        <td>Shea Stadium, Nueva York</td>
+                        <td>Citi Field</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                    <tr>
+                        <td>30/01/1969</td>
+                        <td>Londres</td>
+                        <td>Edificio de la sede de Apple Corps</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                    <tr>
+                        <td>22 May</td>
+                        <td>Valencia</td>
+                        <td>Moon Club</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about container">
+            <h2>About the Band</h2>
+
+            <div class="about__content">
+                <img id="imgblack" src="assets/IMG/fondo-negro-the-beatles" alt="Band photo">
+
+                <article>
+                    <p>
+                        The Beatles, known in the Spanish-speaking world as Los Beatles,
+                        were a British rock band formed in Liverpool in 1960. 
+                        The original lineup consisted of John Lennon, Paul McCartney, George Harrison, and Ringo Starr. 
+                        They are widely considered the most influential band in popular music and were instrumental in 
+                        the development of the 1960s counterculture and the recognition of popular music as an art form.
+                        With roots in skiffle, beat, and 1950s rock 'n' roll, their sound incorporated elements of classical
+                        music and traditional pop in innovative ways. 
+                        The band also explored musical styles ranging from folk and Indian music to psychedelia and hard rock. 
+                        As pioneers in recording, songwriting, and performance, the Beatles revolutionized many aspects of the music 
+                        industry and were often hailed as leaders of the youth and sociocultural movements of the era.
+                    </p>
+
+                    <!-- Required list -->
+                    <h3>Our Influences</h3>
+                    <ul>
+                        <li>skiffle</li>
+                        <li>Beat/li>
+                        <li> rock 'n' roll </li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- MEDIA -->
+        <section id="media" class="media container">
+            <h2>Multimedia</h2>
+
+            <article class="media__grid">
+                <img src="assets/IMG/poster-one" alt="">
+                <img src="./assets/IMG/poster-two" alt="">
+                <img src="./assets/IMG/poster-three.jpeg" alt="">
+                <img src="./assets/IMG/poster4jpeg" alt="">
+                <img src="./assets/IMG/fivejpg" alt="">
+                <img src="assets/IMG/6.jpg" alt="">
+            </article>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="container footer__content">
+            <p>© <span id="year"></span> Shattered Riffs</p>
+
+            <!-- Another possible list -->
+            <ul class="social">
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Spotify</a></li>
+                <li><a href="#">YouTube</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
